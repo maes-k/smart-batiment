@@ -102,3 +102,34 @@ input,select,textarea{font-size:14px}
 .pool-quote strong{display:block;color:#173c2e;font-size:16px;margin-top:6px}.pool-actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px}.pool-actions .btn{white-space:normal;text-align:center}
 @media(max-width:1000px){.pool-feature{gap:30px}.pool-photo img{height:480px}}
 @media(max-width:800px){.pool-feature{grid-template-columns:1fr;gap:28px;margin-block:0 28px}.pool-photo img{height:auto;aspect-ratio:4/3}.pool-copy h2{margin-top:16px}.pool-actions{gap:20px}.pool-copy>p{font-size:16px}}
+/* Optimisation de l'accessibilité - 07/12/2026 */
+
+:root {
+  --green: #00703f;
+}
+
+/* Contraste des liens textuels */
+.heading-aside .text-link {
+  color: var(--green);
+}
+
+/* Lisibilité des numéros des cartes */
+.solution-card-top > span {
+  opacity: 1;
+  color: var(--ink);
+}
+
+/* Numéros sur les cartes à fond sombre */
+.solution-card.securite .solution-card-top > span {
+  color: #e2ecdc;
+}
+
+/* Contraste du badge "Le bon équilibre" */
+.pick {
+  color: var(--ink);
+}
+
+/* Lisibilité des numéros des étapes */
+.step > span {
+  color: var(--green);
+}
