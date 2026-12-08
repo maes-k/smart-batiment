@@ -277,3 +277,13 @@ textarea,
     white-space: normal;
   }
 }
+/* Correction du contraste des numeros de profil - 08/12/2026 */
+.profile-number {
+  position: static;
+  display: block;
+  font-size: 36px;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  color: #607b57;
+  margin-bottom: 12px;
+}
