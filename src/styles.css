@@ -133,3 +133,147 @@ input,select,textarea{font-size:14px}
 .step > span {
   color: var(--green);
 }
+/* =========================================
+   Optimisation de la lisibilité - 08/12/2026
+   ========================================= */
+
+/* Texte général */
+body {
+  font-size: 16px;
+}
+
+/* Navigation et boutons principaux */
+.nav a,
+.header-cta,
+.btn,
+.text-link,
+.hero-actions .btn,
+.hero-actions .text-link,
+.heading-aside .text-link,
+.offer-section .section-heading > .text-link,
+.equipment-section > .section-heading > .text-link,
+.equipment-bottom > .text-link,
+.ready-box .btn,
+.profile-story > .btn {
+  font-size: 16px;
+}
+
+/* Paragraphes et descriptions */
+.hero-copy > p,
+.heading-aside p,
+.solution-card p,
+.demo-copy > p,
+.offer-card > p,
+.solar-banner p,
+.process > div > p,
+.step p,
+.faq-item p,
+.contact-banner p,
+.page-intro > p,
+.solution-detail > div > p,
+.custom-offer p,
+.universe-hero p,
+.values-grid p,
+.inspiration > p,
+.contact-copy > p,
+.contact-note p,
+.contact-form > p,
+.ready-box p,
+.modal-copy > p,
+.everyday-intro,
+.day-moment p,
+.equipment-copy > p,
+.equipment-tip p,
+.equipment-bottom > p,
+.project-guide-head > p,
+.profile-story > p,
+.profile-checklist > div > p,
+.pool-copy > p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Listes et caractéristiques des offres */
+.offer-card li,
+.offer-modal li,
+.modal-copy li,
+.detail-list li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Éléments interactifs */
+.scene-tabs button,
+.faq-item button,
+.anchor-pills a,
+.filters button,
+.inspiration-grid button > span,
+.equipment-copy > button,
+.equipment-tip a,
+.profile-tabs > button,
+.benefit-strip > span,
+.benefit-strip a,
+.control-row {
+  font-size: 16px;
+}
+
+/* Coordonnées et formulaires */
+.contact-methods > * > div,
+.contact-methods strong,
+.contact-form label,
+.camera-selector,
+input,
+select,
+textarea,
+.camera-selector select,
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  font-size: 16px;
+}
+
+/* Textes secondaires */
+.hero-note,
+.floating-status small,
+.demo-caption,
+.price-note,
+.inspiration > small,
+.contact-form > small,
+.day-note,
+.profile-note {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Pied de page */
+.footer-main p,
+.footer-location {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.footer-main > div > a:not(.brand),
+.footer-label,
+.footer-bottom {
+  font-size: 14px;
+}
+
+/* Ajustements pour les petits écrans */
+@media (max-width: 580px) {
+  .header-cta,
+  .scene-tabs button,
+  .filters button,
+  .anchor-pills a,
+  .profile-tabs > button {
+    font-size: 14px;
+  }
+
+  .heading-aside .text-link,
+  .offer-section .section-heading > .text-link {
+    max-width: none;
+  }
+
+  .equipment-bottom > .text-link {
+    white-space: normal;
+  }
+}
